@@ -15,7 +15,7 @@
     "./studio": "./src/studio.mjs"
   },
   "bin": {
-    "sqlite-tm": "./bin/sqlite-tm.mjs"
+    "sqlite-tm": "bin/sqlite-tm.mjs"
   },
   "scripts": {
     "test": "node test/run.mjs",
@@ -40,7 +40,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AI-GrandFather/sqlite-time-machine.git"
+    "url": "git+https://github.com/AI-GrandFather/sqlite-time-machine.git"
   },
   "homepage": "https://github.com/AI-GrandFather/sqlite-time-machine#readme",
   "bugs": {
