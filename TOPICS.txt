@@ -1,0 +1,10 @@
+sqlite
+database-migrations
+schema-diff
+query-optimizer
+er-diagram
+data-anonymization
+sqlite-tools
+zero-dependency
+nodejs
+devtools

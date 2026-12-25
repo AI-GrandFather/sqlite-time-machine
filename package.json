@@ -1,0 +1,49 @@
+{
+  "name": "sqlite-time-machine",
+  "version": "1.0.0",
+  "description": "Zero-dependency SQLite schema & row diff engine, idempotent migration generator, EXPLAIN QUERY PLAN index advisor, Git-style snapshots, PII anonymizer, SVG ER diagrams, and local visual explorer.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./db": "./src/db.mjs",
+    "./diff": "./src/diff.mjs",
+    "./profiler": "./src/profiler.mjs",
+    "./snapshots": "./src/snapshots.mjs",
+    "./anonymize": "./src/anonymize.mjs",
+    "./er-diagram": "./src/er-diagram.mjs",
+    "./studio": "./src/studio.mjs"
+  },
+  "bin": {
+    "sqlite-tm": "./bin/sqlite-tm.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "start": "node bin/sqlite-tm.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "sqlite",
+    "database-migrations",
+    "schema-diff",
+    "sqlite-diff",
+    "query-profiler",
+    "index-advisor",
+    "er-diagram",
+    "pii-anonymization",
+    "zero-dependency",
+    "devtools"
+  ],
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-GrandFather/sqlite-time-machine.git"
+  },
+  "homepage": "https://github.com/AI-GrandFather/sqlite-time-machine#readme",
+  "bugs": {
+    "url": "https://github.com/AI-GrandFather/sqlite-time-machine/issues"
+  }
+}
