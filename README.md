@@ -1,5 +1,10 @@
 # sqlite-time-machine
 
+[![CI](https://github.com/AI-GrandFather/sqlite-time-machine/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/sqlite-time-machine/actions/workflows/ci.yml)
+[![Node](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
+[![Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
+
 **Zero-dependency SQLite schema & row-level diff engine, idempotent SQL migration generator, `EXPLAIN QUERY PLAN` index advisor, Git-style snapshots, FK-preserving PII anonymizer, SVG ER diagrams, and local visual explorer.**
 
 No `node_modules`. No native compilation. No Docker. Runs directly on Node.js 22.5+'s built-in `node:sqlite` with automatic fallback to `python3` stdlib `sqlite3` or the `sqlite3` CLI on older Node 20 environments.
