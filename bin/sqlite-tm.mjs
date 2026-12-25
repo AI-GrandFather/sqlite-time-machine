@@ -17,7 +17,7 @@ import {
   startStudio,
 } from "../src/index.mjs";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 function printHelp() {
   console.log(`sqlite-time-machine v${VERSION} — Zero-dependency SQLite diff, migrations, profiler, snapshots & explorer

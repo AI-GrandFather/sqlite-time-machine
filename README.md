@@ -9,6 +9,16 @@
 
 No `node_modules`. No native compilation. No Docker. Runs directly on Node.js 22.5+'s built-in `node:sqlite` with automatic fallback to `python3` stdlib `sqlite3` or the `sqlite3` CLI on older Node 20 environments.
 
+![Terminal demo of sqlite-time-machine](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/sqlite-time-machine diff v1.db v2.db --rows
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## Why this exists
 
 Most SQLite tools either require native C++ add-ons (`better-sqlite3`), pull in dozens of dependencies, or only compare schemas without touching data, query plans, or rollback safety. `sqlite-time-machine` puts the full SQLite lifecycle in one zero-dependency package:

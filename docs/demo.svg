@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 917 260" width="917" height="260" role="img" aria-label="Terminal output of sqlite-tm diff v1.db v2.db --rows">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3;white-space:pre}.l{opacity:0;animation:a .15s ease-out forwards}@keyframes a{to{opacity:1}}@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}}</style>
+<rect width="917" height="260" rx="10" fill="#0d1117" stroke="#30363d"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+<text x="20" y="60" style="fill:#7ee787">$</text><text x="36.86" y="60" font-weight="700">sqlite-tm diff v1.db v2.db --rows</text>
+<g class="l" style="animation-delay:0.50s"><text x="20.0" y="92" textLength="472.1" lengthAdjust="spacingAndGlyphs">Schema fingerprint: 2646f1e7e70d6df2 -&gt; 26083e84af5b7f93</text></g>
+<g class="l" style="animation-delay:0.55s"><text x="20.0" y="112" textLength="286.6" lengthAdjust="spacingAndGlyphs">  ~ TABLE users [rebuild required]</text></g>
+<g class="l" style="animation-delay:0.60s"><text x="20.0" y="132" textLength="185.5" lengthAdjust="spacingAndGlyphs">      + COL email TEXT</text></g>
+<g class="l" style="animation-delay:0.65s"><text x="20.0" y="152" textLength="269.8" lengthAdjust="spacingAndGlyphs">      ~ COL age: TEXT -&gt; INTEGER</text></g>
+<g class="l" style="animation-delay:0.75s"><text x="20.0" y="192" textLength="168.6" lengthAdjust="spacingAndGlyphs">Row changes: 4 total</text></g>
+<g class="l" style="animation-delay:0.80s"><text x="20.0" y="212" textLength="379.3" lengthAdjust="spacingAndGlyphs">  orders: +0 inserted, ~0 updated, -2 deleted</text></g>
+<g class="l" style="animation-delay:0.85s"><text x="20.0" y="232" textLength="370.9" lengthAdjust="spacingAndGlyphs">  users: +0 inserted, ~0 updated, -2 deleted</text></g>
+</svg>

@@ -1,6 +1,6 @@
 {
   "name": "sqlite-time-machine",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-dependency SQLite schema & row diff engine, idempotent migration generator, EXPLAIN QUERY PLAN index advisor, Git-style snapshots, PII anonymizer, SVG ER diagrams, and local visual explorer.",
   "type": "module",
   "main": "./src/index.mjs",
@@ -51,6 +51,7 @@
     "src/",
     "README.md",
     "LICENSE",
+    "CHANGELOG.md",
     "SECURITY.md"
   ]
 }
