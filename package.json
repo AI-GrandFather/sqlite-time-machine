@@ -45,5 +45,12 @@
   "homepage": "https://github.com/AI-GrandFather/sqlite-time-machine#readme",
   "bugs": {
     "url": "https://github.com/AI-GrandFather/sqlite-time-machine/issues"
-  }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ]
 }
